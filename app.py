@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
 import seaborn as sns
 
-st.set_page_config(page_title="Food Delivery Analysis", page_icon="🍔", layout="wide")
+st.set_page_config(page_title="Food Delivery Analysis", page_icon="", layout="wide")
 
 
 def show_plot():
@@ -20,7 +20,7 @@ def show_plot():
     plt.close("all")
 
 
-st.title("🍔 Food Delivery Orders Analysis")
+st.title(" Food Delivery Orders Analysis")
 st.caption("Data cleaning and visualization dashboard")
 
 # ---------------- Load data ----------------
